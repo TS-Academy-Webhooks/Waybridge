@@ -1,6 +1,6 @@
 // lib/session.ts
 // Server-side session management: stores the backend JWT in an httpOnly
-// cookie, per Next.js's stateless-session pattern
+// cookie, per Next.ts's stateless-session pattern
 // (see node_modules/next/dist/docs/01-app/02-guides/authentication.md).
 import "server-only";
 import { cookies } from "next/headers";
